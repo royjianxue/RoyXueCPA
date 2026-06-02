@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Roy Xue, CPA | U.S. Tax Advisory</title>
+    <meta
+      name="description"
+      content="U.S. individual and small business tax advisory, preparation, and filing services by a CPA."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Roy Xue CPA home">
+        <span class="brand-mark">R</span>
+        <span>
+          <strong>Roy Xue, CPA</strong>
+          <small data-i18n="brandSub">Tax Studio</small>
+        </span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="#services" data-i18n="navServices">服务</a>
+        <a href="#planner" data-i18n="navPlanner">税务规划</a>
+        <a href="#intake" data-i18n="navStart">开始咨询</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" type="button" id="languageToggle" aria-label="Switch language">
+          <span>EN</span>
+        </button>
+        <a class="primary-action" href="#intake" data-i18n="bookCall">预约咨询</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="workspace">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="eyebrow">美国个人税务 · 小型企业税务 · CPA 咨询</p>
+          <h1 data-i18n="headline">让报税、规划和合规变得清楚、有节奏、可交付。</h1>
+          <p class="lede" data-i18n="lede">
+            为 W-2、1099、自雇人士、LLC、S-Corp 和跨州收入客户提供税务咨询、申报准备和年度规划服务。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action large" href="#intake" data-i18n="startIntake">开始税务评估</a>
+            <a class="secondary-action large" href="#planner" data-i18n="viewPlanner">查看规划工具</a>
+          </div>
+          <dl class="quick-stats" aria-label="Practice highlights">
+            <div>
+              <dt data-i18n="statOne">个人税务</dt>
+              <dd data-i18n="statOneText">1040, RSU, Schedule C, rental</dd>
+            </div>
+            <div>
+              <dt data-i18n="statTwo">企业税务</dt>
+              <dd data-i18n="statTwoText">LLC, 1120-S, 1065, payroll</dd>
+            </div>
+            <div>
+              <dt data-i18n="statThree">规划周期</dt>
+              <dd data-i18n="statThreeText">季度预估税与年终策略</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-media" aria-label="CPA tax office workspace">
+          <img src="assets/tax-office-hero.png" alt="Organized CPA desk with tax documents and a financial dashboard" />
+        </div>
+
+        <aside class="triage-panel" aria-labelledby="triageTitle">
+          <div class="panel-heading">
+            <p class="eyebrow" data-i18n="triageLabel">快速分流</p>
+            <h2 id="triageTitle" data-i18n="triageTitle">你现在最需要哪类帮助？</h2>
+          </div>
+          <div class="choice-grid" role="group" aria-label="Tax service selector">
+            <button class="choice active" type="button" data-service="individual">
+              <span data-i18n="choiceIndividual">个人报税</span>
+            </button>
+            <button class="choice" type="button" data-service="business">
+              <span data-i18n="choiceBusiness">小型企业</span>
+            </button>
+            <button class="choice" type="button" data-service="planning">
+              <span data-i18n="choicePlanning">税务规划</span>
+            </button>
+          </div>
+          <div class="service-result" id="serviceResult" aria-live="polite"></div>
+        </aside>
+      </section>
+
+      <section class="section-band" id="services">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="servicesLabel">服务范围</p>
+          <h2 data-i18n="servicesTitle">从一次申报到全年顾问，都能有清晰流程。</h2>
+        </div>
+        <div class="service-cards">
+          <article>
+            <span class="service-icon">1040</span>
+            <h3 data-i18n="cardIndividualTitle">个人税务申报</h3>
+            <p data-i18n="cardIndividualText">适合 W-2、1099、股票期权、出租房、跨州收入、自雇副业等个人客户。</p>
+          </article>
+          <article>
+            <span class="service-icon">Biz</span>
+            <h3 data-i18n="cardBusinessTitle">小型企业税务</h3>
+            <p data-i18n="cardBusinessText">覆盖 LLC、Partnership、S-Corp、bookkeeping review、工资税协调与年度申报。</p>
+          </article>
+          <article>
+            <span class="service-icon">Plan</span>
+            <h3 data-i18n="cardPlanningTitle">主动税务规划</h3>
+            <p data-i18n="cardPlanningText">季度预估税、实体选择、合理薪资、退休计划和年终扣除策略。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="planner" id="planner">
+        <div class="planner-copy">
+          <p class="eyebrow" data-i18n="plannerLabel">Tax Readiness</p>
+          <h2 data-i18n="plannerTitle">用几个问题估算复杂度，并生成资料清单。</h2>
+        </div>
+
+        <form class="estimator" id="taxEstimator" action="mailto:royjianxue@yahoo.com" method="post" enctype="text/plain">
+          <label>
+            <span data-i18n="clientNameLabel">姓名</span>
+            <input id="clientName" name="clientName" autocomplete="name" placeholder="Jane Chen" />
+          </label>
+          <label>
+            <span data-i18n="clientEmailLabel">邮箱</span>
+            <input id="clientEmail" name="clientEmail" type="email" autocomplete="email" placeholder="jane@example.com" />
+          </label>
+          <label>
+            <span data-i18n="filingType">申报类型</span>
+            <select id="filingType">
+              <option value="individual" data-i18n="optIndividual">个人 / 家庭</option>
+              <option value="sole" data-i18n="optSole">自雇 / Schedule C</option>
+              <option value="entity" data-i18n="optEntity">LLC / Partnership / S-Corp</option>
+            </select>
+          </label>
+          <label>
+            <span data-i18n="statesCount">涉及州数</span>
+            <input id="statesCount" type="number" min="1" max="10" value="1" />
+          </label>
+          <label class="checkbox-row">
+            <input id="hasRental" type="checkbox" />
+            <span data-i18n="hasRental">有出租房或房地产投资</span>
+          </label>
+          <label class="checkbox-row">
+            <input id="hasInvestments" type="checkbox" />
+            <span data-i18n="hasInvestments">有股票、RSU、crypto 或 K-1</span>
+          </label>
+          <label class="checkbox-row">
+            <input id="needsPlanning" type="checkbox" />
+            <span data-i18n="needsPlanning">需要季度预估税或年终规划</span>
+          </label>
+          <label>
+            <span data-i18n="plannerMessageLabel">补充说明</span>
+            <textarea id="plannerMessage" name="plannerMessage" rows="4" placeholder="报税年度、所在州、收入类型、企业结构等"></textarea>
+          </label>
+          <button class="primary-action large" type="submit" data-i18n="plannerSubmit">提交</button>
+        </form>
+
+        <div class="estimate-output" aria-live="polite">
+          <div>
+            <span data-i18n="complexity">复杂度</span>
+            <strong id="complexityLevel">Standard</strong>
+          </div>
+          <div>
+            <span data-i18n="starterRange">起步区间</span>
+            <strong id="feeRange">$225 - $425</strong>
+          </div>
+          <ul id="documentList"></ul>
+        </div>
+      </section>
+
+      <section class="intake contact-section" id="intake">
+        <div class="intake-copy">
+          <p class="eyebrow" data-i18n="intakeLabel">咨询联系方式</p>
+          <h2 data-i18n="intakeTitle">需要个人或小型企业税务帮助，可以直接联系 Roy Xue, CPA。</h2>
+          <p data-i18n="intakeText">
+            请简单说明你的报税年度、所在州、收入类型或企业结构，我会尽快回复并安排下一步。
+          </p>
+        </div>
+
+        <div class="contact-card" aria-label="Consultation contact information">
+          <div>
+            <span data-i18n="contactPersonLabel">联系人</span>
+            <strong>Roy Xue, CPA</strong>
+          </div>
+          <div>
+            <span data-i18n="phoneLabel">电话</span>
+            <a href="tel:+16169876259">616-987-6259</a>
+          </div>
+          <div>
+            <span data-i18n="emailContactLabel">邮件</span>
+            <a href="mailto:royjianxue@yahoo.com">royjianxue@yahoo.com</a>
+          </div>
+          <div class="license-info">
+            <span data-i18n="licenseLabel">执照信息</span>
+            <strong data-i18n="licenseTitle">Michigan CPA License</strong>
+            <p data-i18n="licenseDetails">Licensed as Jian Xue · License No. 1101039314 · Expires 07/31/2027</p>
+          </div>
+          <div class="contact-actions">
+            <a class="primary-action large" href="tel:+16169876259" data-i18n="callNow">拨打电话</a>
+            <a class="secondary-action large" href="mailto:royjianxue@yahoo.com" data-i18n="emailNow">发送邮件</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Roy Xue, CPA</p>
+      <p data-i18n="footerText">Roy Xue, CPA 提供美国个人与小型企业税务咨询、申报和规划服务。Michigan CPA License No. 1101039314.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
